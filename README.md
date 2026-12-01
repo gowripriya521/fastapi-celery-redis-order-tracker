@@ -1,4 +1,4 @@
-# 🍕 Food Order Tracker | FastAPI, Celery, Redis & Docker
+# 🍕 Food Order Tracker | FastAPI, Celery, Redis & Docker      
 
 A **distributed, asynchronous food order tracking system** built with **Python, FastAPI, Celery, Redis, and Docker**. The API accepts an order and quickly returns tracking identifiers, while Celery workers process payment, prepare food items concurrently, pack the order, dispatch delivery, and schedule a follow-up feedback email in the background.
 
