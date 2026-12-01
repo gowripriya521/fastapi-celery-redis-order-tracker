@@ -419,7 +419,7 @@ By building this project, you can practice:
 * Add structured logging and health-check endpoints.
 * Add Docker Compose configuration with health checks and service dependencies.
 * Add automated unit and integration tests for API endpoints and Celery tasks.
-* Add monitoring and metrics (e.g., Flower or Prometheus) for queue length, task duration, retries, and worker health.
+* Add monitoring and metrics (e.g.,Flower or Prometheus) for queue length, task duration, retries, and worker health.
 
 ## Keywords
 
