@@ -38,5 +38,5 @@ services:
         condition: service_healthy
     command: celery -A task worker --loglevel=info --pool=threads --concurrency=4 -n worker1@%h
 
-volumes:
+volumes:      
   redis_data:
