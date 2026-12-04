@@ -4,7 +4,7 @@ import random
 import smtplib
 from email.message import EmailMessage
 from celery import Celery
-from dotenv import load_dotenv
+from dotenv import load_dotenv            
 
 load_dotenv()
 
